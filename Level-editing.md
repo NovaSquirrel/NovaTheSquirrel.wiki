@@ -38,8 +38,8 @@ Control layer
 
 Teleports
 ---------
-* `A-B`: For doors only, writing Name1-Name2 and Name2-Name1 on two doors links them together.
-* `X,Y`: X and Y position
-* `X,Y,Level`: X and Y position, and level
-* `LevelName`: Links to another level map
-* `*ScriptName`: Runs a dialog script instead of teleporting
+* `A-B`: For doors only, writing Name1-Name2 and Name2-Name1 on two doors links them together. 2 bytes.
+* `X,Y`: X and Y position. 2 bytes.
+* `X,Y,Level`: X and Y position, and level. 3 bytes.
+* `LevelName`: Links to another level map. 2 bytes.
+* `*ScriptName`: Runs a dialog script instead of teleporting. 3 bytes.
